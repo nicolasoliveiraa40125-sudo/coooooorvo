@@ -1,0 +1,12 @@
+{
+  "entity.cavernas.espreitador_pai": "Espreitador Pai",
+  "entity.cavernas.espreitador_filhote": "Filhote de Espreitador",
+  "item.cavernas.cristal_abissal": "Cristal Abissal",
+  "item.cavernas.espada_abissal": "Espada Abissal",
+  "item.cavernas.picareta_abissal": "Picareta Abissal",
+  "item.cavernas.machado_abissal": "Machado Abissal",
+  "item.cavernas.ovo_pai": "Ovo de Espreitador Pai",
+  "item.cavernas.ovo_filhote": "Ovo de Filhote",
+  "entity.cavernas.corvo": "Corvo da Noite",
+  "item.cavernas.ovo_corvo": "Ovo de Corvo da Noite"
+}
